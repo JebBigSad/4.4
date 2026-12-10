@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Настройки Web Clipper</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <h1>Настройки</h1>
+  <form id="form">
+    <label>
+      Цвет бейджа
+      <input type="color" id="badgeColor">
+    </label>
+    <label>
+      Максимум записей (10–200)
+      <input type="number" id="maxItems" min="10" max="200">
+    </label>
+    <label>
+      <input type="checkbox" id="autoMarkRead">
+      Отмечать прочитанной при переходе по ссылке
+    </label>
+    <button type="submit">Сохранить</button>
+  </form>
+  <div id="status"></div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
